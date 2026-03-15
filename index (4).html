@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biodata – Sheikh Takia Nowshin Sadia</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Upright:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Great+Vibes&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Amiri:ital,wght@0,400;0,700;1,400&family=Josefin+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ══════════════════════════════════════════
+   CSS CUSTOM PROPERTIES
+══════════════════════════════════════════ */
+:root {
+  --rose:#e8557a; --rose-light:#f7a8bf; --rose-dark:#c0395a;
+  --gold:#d4a843; --gold-light:#f0d080; --gold-dark:#a07820;
+  --purple:#9b59b6; --purple-light:#c39bd3;
+  --teal:#1abc9c; --green:#2d7a4f;
+  --text:#1e1028; --text-mid:#4a2d6e; --text-light:#7a5a9a;
+
+  --f-display:    'Cinzel Decorative', serif;
+  --f-serif:      'Cormorant Upright', Georgia, serif;
+  --f-script:     'Great Vibes', cursive;
+  --f-sans:       'Josefin Sans', sans-serif;
+  --f-body:       'Libre Baskerville', serif;
+  --f-arabic:     'Amiri', serif;
+
+  /* fluid spacing tokens */
+  --pad-x: clamp(18px, 5vw, 60px);
+  --pad-y: clamp(24px, 4vw, 52px);
+  --gap:   clamp(12px, 2vw, 22px);
+  --r:     clamp(8px,  1.5vw, 14px);
+}
+
+/* ══════════════════════════════════════════
+   RESET & BASE
+══════════════════════════════════════════ */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+
+body {
+  background: linear-gradient(135deg,#1a0a2e 0%,#0f1b3c 30%,#1a0a2e 60%,#2d0a1e 100%);
+  font-family: var(--f-body);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* cursor only on real pointer devices */
+@media (pointer:fine) {
+  body { cursor:none; }
+  #cursor, #cursor-trail { display:block; }
+}
+@media (pointer:coarse) {
+  #cursor, #cursor-trail { display:none; }
+}
+
+/* ══════════════════════════════════════════
+   CUSTOM CURSOR
+══════════════════════════════════════════ */
+#cursor {
+  position:fixed; width:18px; height:18px;
+  background: radial-gradient(circle,rgba(232,85,122,.9),rgba(155,89,182,.6));
+  border-radius:50%; pointer-events:none; z-index:9999;
+  transform:translate(-50%,-50%);
+  transition:width .15s,height .15s,background .2s;
+  box-shadow:0 0 12px rgba(232,85,122,.8),0 0 24px rgba(232,85,122,.3);
+  mix-blend-mode:screen; display:none;
+}
+#cursor-trail {
+  position:fixed; width:40px; height:40px;
+  border:1.5px solid rgba(212,168,67,.6);
+  border-radius:50%; pointer-events:none; z-index:9998;
+  transform:translate(-50%,-50%);
+  transition:left .08s ease,top .08s ease;
+  display:none;
+}
+
+/* ══════════════════════════════════════════
+   PARTICLE CANVAS
+══════════════════════════════════════════ */
+#particleCanvas {
+  position:fixed; inset:0;
+  width:100%; height:100%;
+  pointer-events:none; z-index:0;
+}
+
+/* ══════════════════════════════════════════
+   HINT TOAST
+══════════════════════════════════════════ */
+#hint {
+  position:fixed; bottom:20px; left:50%; transform:translateX(-50%);
+  background:rgba(26,10,46,.9); border:1px solid rgba(212,168,67,.35);
+  backdrop-filter:blur(12px);
+  color:rgba(255,255,255,.75);
+  font-family:var(--f-sans); font-size:clamp(11px,2.5vw,14px); letter-spacing:2px;
+  padding:9px 22px; border-radius:40px;
+  z-index:200; animation:hintFade 7s ease forwards;
+  pointer-events:none; white-space:nowrap;
+}
+@keyframes hintFade{0%{opacity:0}10%{opacity:1}70%{opacity:1}100%{opacity:0}}
+
+/* ══════════════════════════════════════════
+   PAGE WRAPPER
+══════════════════════════════════════════ */
+.wrapper {
+  position:relative; z-index:1;
+  padding: clamp(16px,4vw,40px) clamp(10px,3vw,20px) clamp(30px,5vw,60px);
+}
+
+.page {
+  max-width:980px; margin:0 auto;
+  background:rgba(255,249,245,.98);
+  border-radius:6px; overflow:hidden;
+  box-shadow:
+    0 0 0 1px rgba(212,168,67,.45),
+    0 0 0 4px rgba(212,168,67,.1),
+    0 20px 80px rgba(0,0,0,.5),
+    0 0 120px rgba(232,85,122,.15);
+  animation:pageReveal 1.1s cubic-bezier(.22,1,.36,1) both;
+}
+@keyframes pageReveal{from{opacity:0;transform:translateY(30px) scale(.97)}to{opacity:1;transform:none}}
+
+/* ══════════════════════════════════════════
+   HEADER
+══════════════════════════════════════════ */
+.header {
+  background:linear-gradient(135deg,#1a0a2e 0%,#2d0a1e 40%,#1a0a2e 70%,#0a1a3e 100%);
+  position:relative; overflow:hidden;
+}
+.header::before {
+  content:''; position:absolute; inset:-50%;
+  background:conic-gradient(from 0deg at 30% 50%,
+    rgba(232,85,122,.25) 0deg,rgba(155,89,182,.2) 90deg,
+    rgba(212,168,67,.2) 180deg,rgba(26,188,156,.15) 270deg,
+    rgba(232,85,122,.25) 360deg);
+  animation:meshSpin 12s linear infinite;
+}
+.header::after {
+  content:''; position:absolute; inset:0;
+  background:radial-gradient(ellipse at center,transparent 30%,rgba(26,10,46,.72) 100%);
+}
+@keyframes meshSpin{to{transform:rotate(360deg)}}
+
+.header-hearts { position:absolute; inset:0; overflow:hidden; pointer-events:none; z-index:1; }
+.hh { position:absolute; animation:floatHeart linear infinite; opacity:0; }
+@keyframes floatHeart{
+  0%{transform:translateY(120%) rotate(0deg);opacity:0}
+  10%{opacity:.6} 90%{opacity:.15}
+  100%{transform:translateY(-80px) rotate(20deg);opacity:0}
+}
+
+.header-inner {
+  position:relative; z-index:2;
+  padding: var(--pad-y) var(--pad-x);
+  display:flex; align-items:center; gap: var(--gap);
+}
+
+/* ── Desktop: side-by-side ── */
+.header-text { flex:1; }
+
+.bismillah {
+  font-family:var(--f-arabic);
+  font-size: clamp(20px, 4vw, 30px);
+  color:var(--gold-light); display:block;
+  margin-bottom: clamp(6px,1vw,12px);
+  text-shadow:0 0 20px rgba(240,208,128,.6);
+  animation:glowPulse 3s ease-in-out infinite;
+}
+@keyframes glowPulse{
+  0%,100%{text-shadow:0 0 20px rgba(240,208,128,.6),0 0 40px rgba(240,208,128,.2)}
+  50%{text-shadow:0 0 35px rgba(240,208,128,.95),0 0 70px rgba(240,208,128,.4)}
+}
+
+.biodata-label {
+  font-family:var(--f-script);
+  font-size: clamp(22px, 4.5vw, 36px);
+  color:var(--rose-light); display:block;
+  margin-bottom:2px; opacity:.92;
+  text-shadow:0 2px 12px rgba(232,85,122,.4);
+}
+
+.header h1 {
+  font-family:var(--f-display);
+  font-size: clamp(22px, 5vw, 46px);
+  font-weight:700; color:#fff;
+  line-height:1.2; margin-bottom: clamp(8px,1.5vw,14px);
+  letter-spacing:.5px;
+  text-shadow:0 2px 24px rgba(232,85,122,.35);
+}
+.name-color {
+  background:linear-gradient(90deg,var(--gold-light),var(--rose-light),var(--purple-light),var(--teal),var(--gold-light));
+  background-size:300% auto;
+  -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+  background-clip:text;
+  animation:shimmer 5s linear infinite;
+}
+@keyframes shimmer{to{background-position:300% center}}
+
+.header-sub {
+  font-family:var(--f-serif);
+  font-size: clamp(13px, 2.2vw, 17px);
+  font-weight:300; color:rgba(255,255,255,.68);
+  line-height:1.8; font-style:italic;
+}
+.header-sub strong {
+  font-style:normal; font-weight:600;
+  color:rgba(255,255,255,.9);
+}
+
+/* Photo frame */
+.photo-frame {
+  width: clamp(90px, 14vw, 136px);
+  height: clamp(110px, 17vw, 166px);
+  flex-shrink:0; position:relative;
+}
+.photo-frame::before {
+  content:''; position:absolute; inset:-3px;
+  background:conic-gradient(var(--gold-light),var(--rose-light),var(--purple-light),var(--teal),var(--gold-light));
+  border-radius:4px; animation:borderSpin 4s linear infinite;
+}
+@keyframes borderSpin{to{transform:rotate(360deg)}}
+.photo-inner {
+  position:relative; z-index:1; width:100%; height:100%;
+  background:rgba(26,10,46,.82); border-radius:3px;
+  display:flex; align-items:center; justify-content:center; overflow:hidden;
+}
+.photo-inner::before {
+  content:''; position:absolute; inset:7px;
+  border:1px solid rgba(212,168,67,.4); border-radius:2px;
+}
+.photo-ph {
+  display:flex; flex-direction:column; align-items:center; gap:8px; opacity:.72;
+}
+.photo-ph span {
+  font-family:var(--f-sans); font-size:9px;
+  letter-spacing:3px; color:var(--gold-light); text-transform:uppercase;
+}
+
+/* ══════════════════════════════════════════
+   RAINBOW RIBBON
+══════════════════════════════════════════ */
+.rainbow-ribbon {
+  height:6px;
+  background:linear-gradient(90deg,#e8557a,#f0a030,#f5e020,#2ecc71,#3498db,#9b59b6,#e8557a);
+  background-size:200% 100%; animation:rainbowMove 3s linear infinite;
+}
+@keyframes rainbowMove{to{background-position:200% center}}
+
+/* ══════════════════════════════════════════
+   GOLD BANNER
+══════════════════════════════════════════ */
+.gold-banner {
+  background:linear-gradient(90deg,#2d0a1e,#5a1535,#2d0a1e);
+  padding: clamp(8px,2vw,13px) var(--pad-x);
+  display:flex; align-items:center; justify-content:center;
+  gap: clamp(8px,2vw,18px); position:relative; overflow:hidden; flex-wrap:wrap;
+}
+.gold-banner::before {
+  content:''; position:absolute; inset:0;
+  background:linear-gradient(90deg,transparent,rgba(212,168,67,.08),transparent);
+  animation:bannerShine 3s ease-in-out infinite;
+}
+@keyframes bannerShine{0%,100%{transform:translateX(-100%)}50%{transform:translateX(100%)}}
+.gold-banner span {
+  font-family:var(--f-sans);
+  color:var(--gold-light); font-size:clamp(9px,2vw,13px);
+  letter-spacing:clamp(1px,0.5vw,4px); text-transform:uppercase;
+  font-weight:500; position:relative; z-index:1;
+}
+.banner-heart {
+  color:var(--rose-light); font-size:clamp(14px,3vw,18px);
+  animation:heartbeat 1.5s ease-in-out infinite; position:relative; z-index:1;
+}
+@keyframes heartbeat{0%,100%{transform:scale(1)}14%{transform:scale(1.35)}28%{transform:scale(1)}42%{transform:scale(1.22)}70%{transform:scale(1)}}
+
+/* ══════════════════════════════════════════
+   SECTIONS
+══════════════════════════════════════════ */
+.section {
+  padding: var(--pad-y) var(--pad-x);
+  border-bottom:1px solid rgba(212,168,67,.15);
+  opacity:0; transform:translateY(28px);
+  transition:opacity .65s ease, transform .65s ease;
+}
+.section.visible { opacity:1; transform:none; }
+.section:last-child { border-bottom:none; }
+
+/* Section title */
+.section-title {
+  display:flex; align-items:center; gap:clamp(10px,2vw,16px);
+  margin-bottom:clamp(18px,3vw,30px);
+}
+.title-icon {
+  width:clamp(32px,5vw,42px); height:clamp(32px,5vw,42px);
+  border-radius:50%; display:flex; align-items:center; justify-content:center;
+  font-size:clamp(15px,3vw,20px); flex-shrink:0;
+  animation:iconPulse 3s ease-in-out infinite;
+}
+@keyframes iconPulse{0%,100%{box-shadow:0 0 0 0 rgba(232,85,122,.4)}50%{box-shadow:0 0 0 10px rgba(232,85,122,0)}}
+.ti-p{background:linear-gradient(135deg,#e8557a,#c0395a);}
+.ti-e{background:linear-gradient(135deg,#9b59b6,#6c3483);}
+.ti-pa{background:linear-gradient(135deg,#d4a843,#a07820);}
+.ti-s{background:linear-gradient(135deg,#1abc9c,#148f77);}
+
+.section-title h2 {
+  font-family:var(--f-display);
+  font-size:clamp(12px, 2.2vw, 19px);
+  font-weight:700; letter-spacing:clamp(1px,0.5vw,2.5px);
+  text-transform:uppercase; line-height:1.3;
+}
+.st-p { color:var(--rose-dark); }
+.st-e { color:var(--purple); }
+.st-pa{ color:var(--gold-dark); }
+.st-s { color:var(--green); }
+
+.title-line { flex:1; height:1.5px; border-radius:2px; }
+.tl-p  { background:linear-gradient(90deg,var(--rose),transparent); }
+.tl-e  { background:linear-gradient(90deg,var(--purple),transparent); }
+.tl-pa { background:linear-gradient(90deg,var(--gold),transparent); }
+.tl-s  { background:linear-gradient(90deg,var(--teal),transparent); }
+
+/* ══════════════════════════════════════════
+   INFO GRID
+══════════════════════════════════════════ */
+.info-grid {
+  display:grid; grid-template-columns:1fr 1fr;
+  gap:2px; background:rgba(232,85,122,.06);
+  border:1px solid rgba(232,85,122,.14);
+  border-radius:var(--r); overflow:hidden;
+}
+.info-item {
+  display:flex; align-items:flex-start; gap:clamp(8px,1.5vw,12px);
+  padding:clamp(10px,2vw,16px) clamp(12px,2vw,20px);
+  background:rgba(255,249,245,.94);
+  border-bottom:1px solid rgba(232,85,122,.07);
+  border-right:1px solid rgba(232,85,122,.07);
+  transition:background .2s;
+}
+.info-item:hover { background:rgba(232,85,122,.04); }
+.info-item.full { grid-column:1/-1; border-right:none; }
+.info-item.no-border { border-bottom:none; }
+
+.info-label {
+  font-family:var(--f-sans);
+  font-size:clamp(9px,1.8vw,12px); font-weight:600;
+  letter-spacing:.8px; color:var(--rose);
+  min-width:clamp(90px,14vw,130px); padding-top:2px;
+  text-transform:uppercase; flex-shrink:0;
+}
+.info-colon { color:var(--gold); flex-shrink:0; font-weight:700; font-size:clamp(13px,2.5vw,16px); }
+.info-value {
+  font-family:var(--f-body);
+  font-size:clamp(13px,2.2vw,16px);
+  color:var(--text); line-height:1.65; flex:1;
+}
+
+/* ══════════════════════════════════════════
+   EDUCATION CARDS
+══════════════════════════════════════════ */
+.edu-list { display:flex; flex-direction:column; gap:clamp(10px,2vw,16px); }
+.edu-card {
+  display:flex; border-radius:var(--r); overflow:hidden;
+  border:1px solid rgba(155,89,182,.2);
+  box-shadow:0 2px 14px rgba(155,89,182,.08);
+  opacity:0; transform:translateX(-20px);
+  transition:opacity .5s ease,transform .5s ease,box-shadow .3s;
+}
+.edu-card.visible { opacity:1; transform:none; }
+.edu-card:hover { transform:translateY(-3px) scale(1.004); box-shadow:0 8px 28px rgba(155,89,182,.18); }
+
+.edu-stripe { width:5px; flex-shrink:0; }
+.es-1{background:linear-gradient(180deg,#9b59b6,#6c3483)}
+.es-2{background:linear-gradient(180deg,#e8557a,#c0395a)}
+.es-3{background:linear-gradient(180deg,#1abc9c,#148f77)}
+.es-4{background:linear-gradient(180deg,#d4a843,#a07820)}
+.es-5{background:linear-gradient(180deg,#3498db,#1a5276)}
+
+.edu-body {
+  flex:1; padding:clamp(14px,2.5vw,20px) clamp(14px,2.5vw,22px);
+  background:linear-gradient(135deg,rgba(155,89,182,.04),rgba(255,255,255,.92));
+}
+.edu-num {
+  display:inline-flex; align-items:center; justify-content:center;
+  width:26px; height:26px; border-radius:50%;
+  font-family:var(--f-display); font-size:11px; font-weight:700;
+  color:#fff; margin-bottom:clamp(6px,1.2vw,10px);
+}
+.en-1{background:#9b59b6} .en-2{background:#e8557a} .en-3{background:#1abc9c}
+.en-4{background:#d4a843} .en-5{background:#3498db}
+
+.edu-degree {
+  font-family:var(--f-serif);
+  font-size:clamp(14px,2.5vw,18px); font-weight:600;
+  color:var(--text); margin-bottom:clamp(8px,1.5vw,12px); line-height:1.35;
+}
+.edu-details { display:grid; grid-template-columns:auto 1fr; gap:clamp(4px,1vw,6px) clamp(8px,1.5vw,14px); }
+.edu-key {
+  font-family:var(--f-sans); font-size:clamp(9px,1.6vw,12px);
+  color:var(--text-light); text-transform:uppercase; letter-spacing:.6px; padding-top:2px;
+}
+.edu-val { font-family:var(--f-body); font-size:clamp(12px,2vw,15px); color:var(--text-mid); }
+
+.edu-side {
+  width:clamp(72px,11vw,96px); flex-shrink:0;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px;
+  background:rgba(155,89,182,.05);
+  border-left:1px solid rgba(155,89,182,.12);
+  padding:12px clamp(6px,1vw,10px);
+}
+.edu-year {
+  font-family:var(--f-display);
+  font-size:clamp(13px,2.5vw,20px); font-weight:700; line-height:1;
+  text-align:center;
+}
+.edu-pill {
+  font-family:var(--f-sans); font-size:clamp(8px,1.3vw,10px);
+  letter-spacing:1px; text-transform:uppercase;
+  padding:3px clamp(6px,1.5vw,12px); border-radius:20px; font-weight:600; white-space:nowrap;
+}
+.ep-on { background:rgba(232,85,122,.12); color:var(--rose-dark); border:1px solid rgba(232,85,122,.3); }
+.ep-done{ background:rgba(45,122,79,.1); color:var(--green); border:1px solid rgba(45,122,79,.28); }
+
+/* ══════════════════════════════════════════
+   PARENTS
+══════════════════════════════════════════ */
+.parents-grid { display:grid; grid-template-columns:1fr 1fr; gap:clamp(14px,2.5vw,22px); }
+
+.parent-card {
+  border-radius:var(--r); overflow:hidden;
+  border:1px solid rgba(212,168,67,.28);
+  box-shadow:0 4px 20px rgba(212,168,67,.08);
+  transition:transform .25s, box-shadow .25s;
+  animation:cardPop .5s cubic-bezier(.34,1.56,.64,1) both;
+}
+.parent-card:hover { transform:translateY(-4px); box-shadow:0 12px 32px rgba(212,168,67,.2); }
+@keyframes cardPop{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
+
+.parent-head {
+  padding:clamp(12px,2vw,18px) clamp(14px,2.5vw,22px);
+  display:flex; align-items:center; gap:clamp(10px,2vw,14px);
+}
+.ph-f { background:linear-gradient(135deg,#1a3a09,#2d5016); }
+.ph-m { background:linear-gradient(135deg,#2d0a1e,#5a1535); }
+
+.parent-avatar {
+  width:clamp(40px,6vw,52px); height:clamp(40px,6vw,52px);
+  border-radius:50%; display:flex; align-items:center; justify-content:center;
+  font-size:clamp(18px,3vw,22px);
+  background:rgba(255,255,255,.15); border:2px solid rgba(255,255,255,.3); flex-shrink:0;
+}
+.parent-role {
+  font-family:var(--f-sans); font-size:clamp(9px,1.5vw,11px);
+  letter-spacing:2px; text-transform:uppercase;
+  color:rgba(255,255,255,.6); margin-bottom:3px;
+}
+.parent-name {
+  font-family:var(--f-serif);
+  font-size:clamp(13px,2.5vw,17px); font-weight:600;
+  color:#fff; line-height:1.35;
+}
+.parent-body { padding:clamp(12px,2vw,16px) clamp(14px,2.5vw,22px) clamp(14px,2.5vw,20px); background:#fff; }
+.parent-occ {
+  font-family:var(--f-body);
+  font-size:clamp(12px,1.8vw,14px); color:var(--text-light);
+  line-height:1.75; font-style:italic;
+}
+
+/* ══════════════════════════════════════════
+   SIBLINGS
+══════════════════════════════════════════ */
+.sib-count {
+  display:inline-flex; align-items:center; gap:8px;
+  background:rgba(26,188,156,.08); border:1px solid rgba(26,188,156,.28);
+  border-radius:30px; padding:clamp(6px,1vw,8px) clamp(14px,2.5vw,20px);
+  margin-bottom:clamp(14px,2.5vw,22px);
+  font-family:var(--f-sans); font-size:clamp(10px,1.8vw,13px);
+  letter-spacing:1.5px; color:var(--green);
+}
+
+.sib-list { display:flex; flex-direction:column; gap:clamp(10px,2vw,16px); }
+.sib-card {
+  display:flex; gap:clamp(12px,2.5vw,18px); align-items:flex-start;
+  padding:clamp(12px,2.5vw,18px) clamp(14px,2.5vw,22px);
+  border-radius:var(--r);
+  border:1px solid rgba(26,188,156,.17);
+  background:linear-gradient(135deg,rgba(26,188,156,.04),rgba(255,255,255,.92));
+  opacity:0; transform:translateX(20px);
+  transition:opacity .5s ease,transform .5s ease,box-shadow .25s;
+}
+.sib-card.visible { opacity:1; transform:none; }
+.sib-card:hover { transform:translateY(-2px); box-shadow:0 6px 22px rgba(26,188,156,.13); }
+
+.sib-avatar {
+  width:clamp(42px,7vw,54px); height:clamp(42px,7vw,54px);
+  border-radius:50%; display:flex; align-items:center; justify-content:center;
+  font-family:var(--f-display); font-size:clamp(16px,3vw,22px);
+  font-weight:700; color:#fff; flex-shrink:0;
+  box-shadow:0 4px 14px rgba(0,0,0,.18);
+}
+.sa-b1{background:linear-gradient(135deg,#3498db,#1a5276)}
+.sa-s {background:linear-gradient(135deg,#e8557a,#c0395a)}
+.sa-b2{background:linear-gradient(135deg,#1abc9c,#148f77)}
+
+.sib-tag {
+  font-family:var(--f-sans); font-size:clamp(9px,1.5vw,11px);
+  letter-spacing:2px; text-transform:uppercase;
+  color:var(--teal); margin-bottom:4px; font-weight:600;
+}
+.sib-name {
+  font-family:var(--f-serif);
+  font-size:clamp(14px,2.8vw,18px); font-weight:600;
+  color:var(--text); margin-bottom:5px; line-height:1.3;
+}
+.sib-occ {
+  font-family:var(--f-body);
+  font-size:clamp(12px,1.8vw,14px); color:var(--text-light);
+  line-height:1.7; font-style:italic;
+}
+
+/* ══════════════════════════════════════════
+   FOOTER
+══════════════════════════════════════════ */
+.footer {
+  background:linear-gradient(135deg,#1a0a2e 0%,#2d0a1e 50%,#0a1a3e 100%);
+  padding:clamp(24px,4vw,38px) var(--pad-x);
+  text-align:center; position:relative; overflow:hidden;
+}
+.footer::before {
+  content:''; position:absolute; inset:-50%;
+  background:conic-gradient(from 180deg at 50% 50%,
+    rgba(232,85,122,.12) 0deg,rgba(155,89,182,.1) 120deg,
+    rgba(212,168,67,.1) 240deg,rgba(232,85,122,.12) 360deg);
+  animation:meshSpin 15s linear infinite reverse;
+}
+.footer-hearts {
+  display:flex; align-items:center; justify-content:center;
+  gap:10px; margin-bottom:clamp(10px,2vw,14px); position:relative; z-index:1;
+}
+.footer-heart { font-size:clamp(14px,3vw,18px); animation:heartbeat 1.5s ease-in-out infinite; }
+.footer-heart:nth-child(2){ animation-delay:.2s; font-size:clamp(18px,4vw,26px); }
+.footer-heart:nth-child(3){ animation-delay:.4s; }
+.footer-line { width:clamp(50px,10vw,90px); height:1px; background:linear-gradient(90deg,transparent,var(--gold),transparent); }
+.footer-dua {
+  font-family:var(--f-script);
+  font-size:clamp(18px,5vw,30px);
+  color:var(--gold-light); margin-bottom:clamp(10px,2vw,16px);
+  position:relative; z-index:1; opacity:.92;
+  text-shadow:0 0 20px rgba(212,168,67,.4);
+}
+.footer p {
+  font-family:var(--f-sans);
+  font-size:clamp(9px,1.5vw,12px); color:rgba(255,255,255,.42);
+  letter-spacing:clamp(1px,.5vw,2px); text-transform:uppercase;
+  position:relative; z-index:1; margin-top:8px;
+}
+
+/* ══════════════════════════════════════════
+   DECO SIDES — hide on narrow screens
+══════════════════════════════════════════ */
+.deco-sides {
+  position:fixed; top:50%; transform:translateY(-50%);
+  display:flex; flex-direction:column; gap:20px;
+  z-index:2; pointer-events:none;
+}
+.deco-left { left:10px; }
+.deco-right { right:10px; }
+.deco-item { font-size:20px; opacity:.5; animation:decoFloat 4s ease-in-out infinite; }
+.deco-item:nth-child(2){ animation-delay:1s; }
+.deco-item:nth-child(3){ animation-delay:2s; }
+.deco-item:nth-child(4){ animation-delay:3s; }
+@keyframes decoFloat{0%,100%{transform:translateY(0);opacity:.38}50%{transform:translateY(-12px);opacity:.7}}
+
+/* ══════════════════════════════════════════
+   RIPPLE (click effect)
+══════════════════════════════════════════ */
+.ripple {
+  position:fixed; border-radius:50%; pointer-events:none;
+  transform:translate(-50%,-50%) scale(0);
+  animation:rippleOut .85s ease-out forwards; z-index:9997;
+}
+@keyframes rippleOut{to{transform:translate(-50%,-50%) scale(1);opacity:0;}}
+
+/* ══════════════════════════════════════════
+   SCROLLBAR
+══════════════════════════════════════════ */
+::-webkit-scrollbar{width:6px;}
+::-webkit-scrollbar-track{background:#1a0a2e;}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--rose),var(--purple));border-radius:3px;}
+
+/* ══════════════════════════════════════════
+   ▸ TABLET  (481 – 768 px)
+══════════════════════════════════════════ */
+@media (max-width:768px) {
+  .header-inner { flex-direction:column-reverse; align-items:center; text-align:center; }
+  .photo-frame  { width:110px; height:135px; }
+  .header h1    { font-size:clamp(20px,7vw,30px); }
+  .header-sub   { font-size:clamp(13px,3vw,15px); }
+  .parents-grid { grid-template-columns:1fr; }
+  .deco-sides   { display:none; }
+}
+
+/* ══════════════════════════════════════════
+   ▸ SMARTPHONE  (≤ 480 px)
+══════════════════════════════════════════ */
+@media (max-width:480px) {
+  .wrapper { padding:10px 6px 30px; }
+
+  /* header stacks nicely */
+  .header-inner { padding:28px 18px 24px; gap:16px; }
+  .photo-frame  { width:90px; height:112px; }
+  .bismillah    { font-size:20px; }
+  .biodata-label{ font-size:24px; }
+  .header h1    { font-size:22px; }
+  .header-sub   { font-size:13px; }
+
+  .gold-banner  { padding:10px 12px; gap:8px; }
+  .gold-banner .hide-sm { display:none; }   /* hide extra banners */
+  .gold-banner span { font-size:9px; letter-spacing:1px; }
+
+  /* single-column info grid */
+  .info-grid    { grid-template-columns:1fr; }
+  .info-item    { padding:10px 14px; }
+  .info-label   { min-width:90px; font-size:9px; }
+  .info-value   { font-size:13px; }
+  .info-item[style*="border:none"] { display:none; }  /* hide spacer */
+
+  /* edu card: hide side panel on tiny screens */
+  .edu-side  { width:70px; }
+  .edu-year  { font-size:13px; }
+  .edu-pill  { font-size:8px; padding:2px 6px; }
+  .edu-degree{ font-size:14px; }
+  .edu-key   { font-size:9px; }
+  .edu-val   { font-size:12px; }
+
+  /* parents */
+  .parents-grid { grid-template-columns:1fr; gap:14px; }
+  .parent-name  { font-size:14px; }
+  .parent-occ   { font-size:12px; }
+
+  /* siblings */
+  .sib-name { font-size:14px; }
+  .sib-occ  { font-size:12px; }
+  .sib-avatar { width:42px; height:42px; font-size:16px; }
+
+  /* section titles */
+  .section-title h2 { font-size:12px; letter-spacing:1px; }
+  .title-icon { width:30px; height:30px; font-size:14px; }
+
+  /* footer */
+  .footer-dua { font-size:20px; }
+
+  /* hide side deco always on mobile */
+  .deco-sides { display:none; }
+
+  /* no hover cards lifting on touch */
+  .edu-card:hover,
+  .parent-card:hover,
+  .sib-card:hover { transform:none; box-shadow:none; }
+}
+
+/* ══════════════════════════════════════════
+   ▸ VERY SMALL  (≤ 360 px)
+══════════════════════════════════════════ */
+@media (max-width:360px) {
+  .edu-side { display:none; }
+  .header h1{ font-size:18px; }
+  .biodata-label { font-size:20px; }
+  .bismillah { font-size:18px; }
+}
+
+/* ══════════════════════════════════════════
+   ▸ LARGE LAPTOP / DESKTOP  (≥ 1100 px)
+══════════════════════════════════════════ */
+@media (min-width:1100px) {
+  .page { max-width:1020px; }
+  .header h1 { font-size:50px; }
+  .bismillah { font-size:32px; }
+  .biodata-label { font-size:38px; }
+  .section-title h2 { font-size:20px; }
+  .info-value { font-size:17px; }
+  .edu-degree { font-size:19px; }
+  .sib-name, .parent-name { font-size:18px; }
+}
+</style>
+</head>
+<body>
+
+<canvas id="particleCanvas"></canvas>
+<div id="cursor"></div>
+<div id="cursor-trail"></div>
+<div id="hint">✨ Move &amp; click for magic ✨</div>
+
+<!-- Deco sides (desktop only via CSS) -->
+<div class="deco-sides deco-left">
+  <div class="deco-item">🌸</div><div class="deco-item">💐</div>
+  <div class="deco-item">🌺</div><div class="deco-item">✨</div>
+</div>
+<div class="deco-sides deco-right">
+  <div class="deco-item">💍</div><div class="deco-item">🌹</div>
+  <div class="deco-item">🕊️</div><div class="deco-item">⭐</div>
+</div>
+
+<div class="wrapper">
+<div class="page">
+
+  <!-- ══ HEADER ══ -->
+  <div class="header">
+    <div class="header-hearts" id="headerHearts"></div>
+    <div class="header-inner">
+      <div class="header-text">
+        <span class="bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</span>
+        <span class="biodata-label">Biodata of</span>
+        <h1>Sheikh Takia<br><span class="name-color">Nowshin Sadia</span></h1>
+        <p class="header-sub">
+          Daughter of <strong>Dr. Hakim Sheikh Md. Ibrahim Khalil</strong><br>
+          &amp; <strong>Dr. Hakim Musammat Rehena Parvin</strong>
+        </p>
+      </div>
+      <div class="photo-frame">
+        <div class="photo-inner">
+          <div class="photo-ph">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="rgba(240,208,128,.8)" stroke-width="1">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+              <circle cx="12" cy="7" r="4"/>
+            </svg>
+            <span>Photo</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="rainbow-ribbon"></div>
+
+  <div class="gold-banner">
+    <span class="banner-heart">♥</span>
+    <span>In Search of a Blessed Union</span>
+    <span class="banner-heart hide-sm">♥</span>
+    <span class="hide-sm">1447 AH · 2026 CE</span>
+    <span class="banner-heart">♥</span>
+  </div>
+
+  <!-- ══ PERSONAL ══ -->
+  <div class="section" id="sec1">
+    <div class="section-title">
+      <div class="title-icon ti-p">🌸</div>
+      <h2 class="st-p">Personal Details</h2>
+      <div class="title-line tl-p"></div>
+    </div>
+    <div class="info-grid">
+      <div class="info-item">
+        <span class="info-label">Full Name</span>
+        <span class="info-colon">:</span>
+        <span class="info-value">Sheikh Takia Nowshin Sadia</span>
+      </div>
+      <div class="info-item">
+        <span class="info-label">Date of Birth</span>
+        <span class="info-colon">:</span>
+        <span class="info-value">04 June, 2001</span>
+      </div>
+      <div class="info-item">
+        <span class="info-label">Nationality</span>
+        <span class="info-colon">:</span>
+        <span class="info-value">Bangladeshi (by birth)</span>
+      </div>
+      <div class="info-item">
+        <span class="info-label">Religion</span>
+        <span class="info-colon">:</span>
+        <span class="info-value">Islam (Sunni)</span>
+      </div>
+      <div class="info-item">
+        <span class="info-label">Marital Status</span>
+        <span class="info-colon">:</span>
+        <span class="info-value">Unmarried</span>
+      </div>
+      <div class="info-item">
+        <span class="info-label">Height</span>
+        <span class="info-colon">:</span>
+        <span class="info-value">5′ – 3″</span>
+      </div>
+      <div class="info-item">
+        <span class="info-label">Blood Group</span>
+        <span class="info-colon">:</span>
+        <span class="info-value">O<sup>+ve</sup> Positive</span>
+      </div>
+      <div class="info-item" style="border:none;background:transparent;"></div>
+      <div class="info-item full">
+        <span class="info-label">Present Address</span>
+        <span class="info-colon">:</span>
+        <span class="info-value">Patwary Bhavan 230/A, Ward No. 24, Lane: Hajipara, Road: Halishahar Road, Agrabad, P.O.: Bandar, Post Code: 4100, P.S.: Double Mooring, District: Chattogram.</span>
+      </div>
+      <div class="info-item full no-border">
+        <span class="info-label">Permanent Address</span>
+        <span class="info-colon">:</span>
+        <span class="info-value">Ibrahim Khalil Mansion, Holding No: 607/173/3, Ward No. 02, Village: Panchahar, Moholla: Mazampara, P.O.: Swalpachapila, Post Code: 2233, P.S.: Pagla, Upazila: Gafargaon, District: Mymensingh.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ EDUCATION ══ -->
+  <div class="section" id="sec2">
+    <div class="section-title">
+      <div class="title-icon ti-e">🎓</div>
+      <h2 class="st-e">Educational Qualification</h2>
+      <div class="title-line tl-e"></div>
+    </div>
+    <div class="edu-list">
+
+      <div class="edu-card" id="ec1">
+        <div class="edu-stripe es-1"></div>
+        <div class="edu-body">
+          <div class="edu-num en-1">1</div>
+          <div class="edu-degree">Bachelor of Business Studies (BBS)</div>
+          <div class="edu-details">
+            <span class="edu-key">University</span><span class="edu-val">National University (NU)</span>
+            <span class="edu-key">Institution</span><span class="edu-val">Islamia College, Chattogram</span>
+            <span class="edu-key">Status</span><span class="edu-val">Final Year (Ongoing)</span>
+          </div>
+        </div>
+        <div class="edu-side">
+          <div class="edu-year" style="color:#9b59b6">BBS</div>
+          <span class="edu-pill ep-on">Ongoing</span>
+        </div>
+      </div>
+
+      <div class="edu-card" id="ec2">
+        <div class="edu-stripe es-2"></div>
+        <div class="edu-body">
+          <div class="edu-num en-2">2</div>
+          <div class="edu-degree">Diploma in Homoeopathic Medicine &amp; Surgery (DHMS)</div>
+          <div class="edu-details">
+            <span class="edu-key">Institution</span><span class="edu-val">Dr. Zakir Hossain City Corporation Homoeopathic Medical College</span>
+            <span class="edu-key">Council</span><span class="edu-val">Bangladesh Homoeopathic Medical Education Council (BHMEC)</span>
+            <span class="edu-key">Status</span><span class="edu-val">Final Year (Ongoing)</span>
+          </div>
+        </div>
+        <div class="edu-side">
+          <div class="edu-year" style="color:#e8557a">DHMS</div>
+          <span class="edu-pill ep-on">Ongoing</span>
+        </div>
+      </div>
+
+      <div class="edu-card" id="ec3">
+        <div class="edu-stripe es-3"></div>
+        <div class="edu-body">
+          <div class="edu-num en-3">3</div>
+          <div class="edu-degree">Diploma in Unani Medicine &amp; Surgery (DUMS)</div>
+          <div class="edu-details">
+            <span class="edu-key">Institution</span><span class="edu-val">Sheikh Md Ibrahim Khalil Mazampara Unani Medical College &amp; Hospital</span>
+            <span class="edu-key">Board</span><span class="edu-val">Bangladesh Board of Unani &amp; Ayurvedic Systems (BBUASM)</span>
+            <span class="edu-key">Passing Year</span><span class="edu-val">2022</span>
+            <span class="edu-key">Reg. No.</span><span class="edu-val">A-3653</span>
+          </div>
+        </div>
+        <div class="edu-side">
+          <div class="edu-year" style="color:#1abc9c">2022</div>
+          <span class="edu-pill ep-done">DUMS</span>
+        </div>
+      </div>
+
+      <div class="edu-card" id="ec4">
+        <div class="edu-stripe es-4"></div>
+        <div class="edu-body">
+          <div class="edu-num en-4">4</div>
+          <div class="edu-degree">Higher Secondary Certificate (H.S.C)</div>
+          <div class="edu-details">
+            <span class="edu-key">Institution</span><span class="edu-val">Agrabad Mohila College</span>
+            <span class="edu-key">Board</span><span class="edu-val">Chittagong</span>
+            <span class="edu-key">Group</span><span class="edu-val">Business Studies</span>
+            <span class="edu-key">Passing Year</span><span class="edu-val">2020</span>
+          </div>
+        </div>
+        <div class="edu-side">
+          <div class="edu-year" style="color:#d4a843">2020</div>
+          <span class="edu-pill ep-done">HSC</span>
+        </div>
+      </div>
+
+      <div class="edu-card" id="ec5">
+        <div class="edu-stripe es-5"></div>
+        <div class="edu-body">
+          <div class="edu-num en-5">5</div>
+          <div class="edu-degree">Secondary School Certificate (S.S.C)</div>
+          <div class="edu-details">
+            <span class="edu-key">Institution</span><span class="edu-val">Agrabad Balika Bidyalay</span>
+            <span class="edu-key">Board</span><span class="edu-val">Chittagong</span>
+            <span class="edu-key">Group</span><span class="edu-val">Business Studies</span>
+            <span class="edu-key">Passing Year</span><span class="edu-val">2018</span>
+          </div>
+        </div>
+        <div class="edu-side">
+          <div class="edu-year" style="color:#3498db">2018</div>
+          <span class="edu-pill ep-done">SSC</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ PARENTS ══ -->
+  <div class="section" id="sec3">
+    <div class="section-title">
+      <div class="title-icon ti-pa">💛</div>
+      <h2 class="st-pa">Parents' Details</h2>
+      <div class="title-line tl-pa"></div>
+    </div>
+    <div class="parents-grid">
+      <div class="parent-card" style="animation-delay:.1s">
+        <div class="parent-head ph-f">
+          <div class="parent-avatar">👨‍⚕️</div>
+          <div>
+            <p class="parent-role">Father</p>
+            <p class="parent-name">Dr. Hakim Sheikh Md. Ibrahim Khalil</p>
+          </div>
+        </div>
+        <div class="parent-body">
+          <p class="parent-occ">Govt. Service Holder (EPB, Ministry of Commerce); Alternative Medicine Practitioner — Homeopathy, Unani &amp; Ayurvedic</p>
+        </div>
+      </div>
+      <div class="parent-card" style="animation-delay:.22s">
+        <div class="parent-head ph-m">
+          <div class="parent-avatar">👩‍⚕️</div>
+          <div>
+            <p class="parent-role">Mother</p>
+            <p class="parent-name">Dr. Hakim Musammat Rehena Parvin</p>
+          </div>
+        </div>
+        <div class="parent-body">
+          <p class="parent-occ">Principal, Sheikh Md Ibrahim Khalil Mazampara Unani Medical College &amp; Hospital; Alternative Medicine Practitioner — Homeopathy, Unani &amp; Ayurvedic</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ SIBLINGS ══ -->
+  <div class="section" id="sec4">
+    <div class="section-title">
+      <div class="title-icon ti-s">🌿</div>
+      <h2 class="st-s">Siblings' Details</h2>
+      <div class="title-line tl-s"></div>
+    </div>
+    <div class="sib-count">👨‍👩‍👧‍👦 &nbsp;2 Brothers &amp; 1 Sister</div>
+    <div class="sib-list">
+
+      <div class="sib-card" id="sib1">
+        <div class="sib-avatar sa-b1">R</div>
+        <div>
+          <p class="sib-tag">1st Brother</p>
+          <p class="sib-name">Sheikh Md. Tasnimul Hassan Ratul</p>
+          <p class="sib-occ">"A" Grade Registered Pharmacist; B.Pharm (Hons.); M.Pharm (Ongoing); Alternative Medicine Practitioner — Homeopathy, Unani</p>
+        </div>
+      </div>
+
+      <div class="sib-card" id="sib2">
+        <div class="sib-avatar sa-s">S</div>
+        <div>
+          <p class="sib-tag">Sister</p>
+          <p class="sib-name">Sheikh Tasmia Nowrin Samia</p>
+          <p class="sib-occ">HSC Examinee, Group – Science; DUMS &amp; DHMS (Ongoing)</p>
+        </div>
+      </div>
+
+      <div class="sib-card" id="sib3">
+        <div class="sib-avatar sa-b2">R</div>
+        <div>
+          <p class="sib-tag">2nd Brother</p>
+          <p class="sib-name">Sheikh Md. Tanzimul Hassan Rihan</p>
+          <p class="sib-occ">Student, Class-V</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ FOOTER ══ -->
+  <div class="footer">
+    <div class="footer-hearts">
+      <div class="footer-line"></div>
+      <span class="footer-heart">♥</span>
+      <span class="footer-heart">♥</span>
+      <span class="footer-heart">♥</span>
+      <div class="footer-line"></div>
+    </div>
+    <p class="footer-dua">"May Allah bless this union with love, mercy and tranquility"</p>
+    <p>Biodata of Sheikh Takia Nowshin Sadia &nbsp;✦&nbsp; Prepared with faith &amp; trust in Allah</p>
+  </div>
+
+</div><!-- .page -->
+</div><!-- .wrapper -->
+
+<!-- ══════════════════════════════════════════
+     JAVASCRIPT
+══════════════════════════════════════════ -->
+<script>
+/* ── detect touch/pointer ── */
+const isTouch = window.matchMedia('(pointer:coarse)').matches;
+
+/* ── mouse state ── */
+const mouse = { x:-999, y:-999, vx:0, vy:0, down:false };
+const cursorEl = document.getElementById('cursor');
+const trailEl  = document.getElementById('cursor-trail');
+let tx=-999, ty=-999;
+
+if (!isTouch) {
+  document.addEventListener('mousemove', e => {
+    mouse.vx = e.clientX - mouse.x;
+    mouse.vy = e.clientY - mouse.y;
+    mouse.x  = e.clientX;
+    mouse.y  = e.clientY;
+    cursorEl.style.left = e.clientX + 'px';
+    cursorEl.style.top  = e.clientY + 'px';
+  });
+  document.addEventListener('mousedown', () => {
+    mouse.down = true;
+    cursorEl.style.width  = '10px'; cursorEl.style.height = '10px';
+    cursorEl.style.background = 'radial-gradient(circle,rgba(240,208,128,.95),rgba(232,85,122,.8))';
+  });
+  document.addEventListener('mouseup', () => {
+    mouse.down = false;
+    cursorEl.style.width  = '18px'; cursorEl.style.height = '18px';
+    cursorEl.style.background = 'radial-gradient(circle,rgba(232,85,122,.9),rgba(155,89,182,.6))';
+  });
+  (function animTrail(){ tx+=(mouse.x-tx)*.12; ty+=(mouse.y-ty)*.12; trailEl.style.left=tx+'px'; trailEl.style.top=ty+'px'; requestAnimationFrame(animTrail); })();
+}
+
+/* ── canvas ── */
+const canvas = document.getElementById('particleCanvas');
+const ctx    = canvas.getContext('2d');
+const resize = () => { canvas.width = window.innerWidth; canvas.height = window.innerHeight; };
+resize(); window.addEventListener('resize', resize);
+
+const EMOJIS = ['❤️','🌸','💕','✨','🌺','💖','⭐','🌹','💍','🕊️','🌷','💫'];
+const COLORS  = ['#e8557a','#d4a843','#9b59b6','#1abc9c','#f0d080','#ff8fab','#c77dff','#7efff5'];
+
+/* ── helpers ── */
+function dH(x,y,s){ctx.beginPath();ctx.moveTo(x,y+s*.3);ctx.bezierCurveTo(x,y,x-s*.5,y,x-s*.5,y+s*.3);ctx.bezierCurveTo(x-s*.5,y+s*.6,x,y+s*.9,x,y+s);ctx.bezierCurveTo(x,y+s*.9,x+s*.5,y+s*.6,x+s*.5,y+s*.3);ctx.bezierCurveTo(x+s*.5,y,x,y,x,y+s*.3);ctx.closePath();ctx.fill();}
+function dS(x,y,s){const oR=s*.5,iR=s*.22;let r=(Math.PI/2)*3,step=Math.PI/5;ctx.beginPath();ctx.moveTo(x,y-oR);for(let i=0;i<5;i++){ctx.lineTo(x+Math.cos(r)*oR,y+Math.sin(r)*oR);r+=step;ctx.lineTo(x+Math.cos(r)*iR,y+Math.sin(r)*iR);r+=step;}ctx.closePath();ctx.fill();}
+const rnd = (a,b) => Math.random()*(b-a)+a;
+const pick = arr => arr[Math.floor(Math.random()*arr.length)];
+
+/* ═══════════════════════════
+   BACKGROUND RAIN PARTICLE
+═══════════════════════════ */
+class BgP {
+  constructor(){ this.reset(true); }
+  reset(init=false){
+    this.x = rnd(0,canvas.width);
+    this.y = init ? rnd(0,canvas.height) : -30;
+    this.size  = rnd(6,20);
+    this.speed = rnd(.3,1.2);
+    this.drift = rnd(-.5,.5);
+    this.rot   = rnd(0,360); this.rotSpd = rnd(-2,2);
+    this.alpha = rnd(.22,.55);
+    this.type  = Math.random()<.42 ? 'emoji' : 'shape';
+    this.emoji = pick(EMOJIS); this.color = pick(COLORS);
+    this.shape = pick(['circle','heart','star','diamond']);
+    this.wob   = rnd(0,Math.PI*2); this.wobS = rnd(.01,.04);
+    this.vx=0; this.vy=0;
+  }
+  update(){
+    if(!isTouch){
+      const dx=this.x-mouse.x, dy=this.y-mouse.y;
+      const d=Math.hypot(dx,dy), R=120;
+      if(d<R&&d>0){ const f=(R-d)/R; this.vx+=(dx/d)*f*3.8; this.vy+=(dy/d)*f*3.8; }
+    }
+    this.vx*=.87; this.vy*=.87;
+    this.wob+=this.wobS;
+    this.x += this.drift+Math.sin(this.wob)*.5+this.vx;
+    this.y += this.speed+this.vy;
+    this.rot += this.rotSpd;
+    if(this.y>canvas.height+40) this.reset();
+  }
+  draw(){
+    ctx.save(); ctx.globalAlpha=this.alpha;
+    ctx.translate(this.x,this.y); ctx.rotate(this.rot*Math.PI/180);
+    if(this.type==='emoji'){ ctx.font=`${this.size}px serif`; ctx.fillText(this.emoji,-this.size/2,this.size/2); }
+    else{
+      ctx.fillStyle=this.color; ctx.shadowColor=this.color; ctx.shadowBlur=8;
+      if(this.shape==='circle'){ ctx.beginPath(); ctx.arc(0,0,this.size*.4,0,Math.PI*2); ctx.fill(); }
+      else if(this.shape==='heart') dH(-this.size*.5,-this.size*.5,this.size);
+      else if(this.shape==='star')  dS(0,0,this.size);
+      else{ ctx.beginPath(); ctx.moveTo(0,-this.size*.5); ctx.lineTo(this.size*.3,0); ctx.lineTo(0,this.size*.5); ctx.lineTo(-this.size*.3,0); ctx.closePath(); ctx.fill(); }
+    }
+    ctx.restore();
+  }
+}
+
+/* ═══════════════════════════
+   MOUSE TRAIL PARTICLE
+═══════════════════════════ */
+class TrailP {
+  constructor(x,y,isTap=false){
+    this.x=x; this.y=y;
+    const spd = isTap ? rnd(2,5) : rnd(.5,3);
+    const ang  = isTap ? rnd(0,Math.PI*2) : rnd(0,Math.PI*2);
+    this.vx = Math.cos(ang)*spd + (isTap?0:mouse.vx*.3);
+    this.vy = Math.sin(ang)*spd + (isTap?0:mouse.vy*.3-1.5);
+    this.life=1; this.decay=rnd(.018,.04);
+    this.size=rnd(5,14); this.color=pick(COLORS);
+    this.type=Math.random()<.5?'emoji':'shape';
+    this.emoji=pick(EMOJIS); this.shape=pick(['circle','heart','star']);
+    this.rot=rnd(0,360); this.rotSpd=rnd(-6,6); this.grav=rnd(.04,.1);
+  }
+  update(){ this.x+=this.vx; this.y+=this.vy; this.vy+=this.grav; this.vx*=.97; this.rot+=this.rotSpd; this.life-=this.decay; return this.life>0; }
+  draw(){
+    ctx.save(); ctx.globalAlpha=this.life*.85;
+    ctx.translate(this.x,this.y); ctx.rotate(this.rot*Math.PI/180);
+    if(this.type==='emoji'){ ctx.font=`${this.size}px serif`; ctx.fillText(this.emoji,-this.size/2,this.size/2); }
+    else{
+      ctx.fillStyle=this.color; ctx.shadowColor=this.color; ctx.shadowBlur=10;
+      if(this.shape==='circle'){ ctx.beginPath(); ctx.arc(0,0,this.size*.4,0,Math.PI*2); ctx.fill(); }
+      else if(this.shape==='heart') dH(-this.size*.5,-this.size*.5,this.size);
+      else dS(0,0,this.size);
+    }
+    ctx.restore();
+  }
+}
+
+/* ═══════════════════════════
+   BURST PARTICLE (click / tap)
+═══════════════════════════ */
+class BurstP {
+  constructor(x,y){
+    this.x=x; this.y=y;
+    const a=rnd(0,Math.PI*2), spd=rnd(3,9);
+    this.vx=Math.cos(a)*spd; this.vy=Math.sin(a)*spd;
+    this.life=1; this.decay=rnd(.012,.022);
+    this.size=rnd(8,20); this.color=pick(COLORS); this.emoji=pick(EMOJIS);
+    this.type=Math.random()<.6?'emoji':'shape';
+    this.shape=pick(['heart','star','diamond','circle']);
+    this.rot=rnd(0,360); this.rotSpd=rnd(-10,10);
+    this.grav=rnd(.08,.18); this.trail=[];
+  }
+  update(){
+    this.trail.push({x:this.x,y:this.y,life:this.life});
+    if(this.trail.length>8) this.trail.shift();
+    this.x+=this.vx; this.y+=this.vy; this.vy+=this.grav;
+    this.vx*=.96; this.vy*=.96; this.rot+=this.rotSpd; this.life-=this.decay;
+    return this.life>0;
+  }
+  draw(){
+    this.trail.forEach((t,i)=>{
+      const a=(i/this.trail.length)*this.life*.4, s=this.size*(i/this.trail.length)*.5;
+      ctx.save(); ctx.globalAlpha=a; ctx.fillStyle=this.color; ctx.shadowColor=this.color; ctx.shadowBlur=6;
+      ctx.beginPath(); ctx.arc(t.x,t.y,s*.35,0,Math.PI*2); ctx.fill(); ctx.restore();
+    });
+    ctx.save(); ctx.globalAlpha=this.life; ctx.translate(this.x,this.y); ctx.rotate(this.rot*Math.PI/180);
+    if(this.type==='emoji'){ ctx.font=`${this.size}px serif`; ctx.fillText(this.emoji,-this.size/2,this.size/2); }
+    else{
+      ctx.fillStyle=this.color; ctx.shadowColor=this.color; ctx.shadowBlur=14;
+      if(this.shape==='circle'){ ctx.beginPath(); ctx.arc(0,0,this.size*.4,0,Math.PI*2); ctx.fill(); }
+      else if(this.shape==='heart') dH(-this.size*.5,-this.size*.5,this.size);
+      else if(this.shape==='star')  dS(0,0,this.size);
+      else{ ctx.beginPath(); ctx.moveTo(0,-this.size*.5); ctx.lineTo(this.size*.35,0); ctx.lineTo(0,this.size*.5); ctx.lineTo(-this.size*.35,0); ctx.closePath(); ctx.fill(); }
+    }
+    ctx.restore();
+  }
+}
+
+/* ═══════════════════════════
+   VORTEX RING
+═══════════════════════════ */
+class VortexRing {
+  constructor(){ this.active=false; }
+  activate(x,y){ this.x=x; this.y=y; this.r=0; this.alpha=.7; this.active=true; }
+  update(){ if(!this.active)return; this.r+=3.5; this.alpha-=.018; if(this.alpha<=0)this.active=false; }
+  draw(){
+    if(!this.active||this.alpha<=0)return;
+    ctx.save(); ctx.globalAlpha=this.alpha;
+    ctx.strokeStyle=`rgba(240,208,128,${this.alpha})`; ctx.lineWidth=2;
+    ctx.shadowColor='rgba(240,208,128,.8)'; ctx.shadowBlur=12;
+    ctx.beginPath(); ctx.arc(this.x,this.y,this.r,0,Math.PI*2); ctx.stroke();
+    ctx.globalAlpha=this.alpha*.4; ctx.strokeStyle=`rgba(232,85,122,${this.alpha})`; ctx.lineWidth=1;
+    ctx.beginPath(); ctx.arc(this.x,this.y,this.r*.7,0,Math.PI*2); ctx.stroke();
+    ctx.restore();
+  }
+}
+
+function drawAura(){
+  if(mouse.x<0)return;
+  const g=ctx.createRadialGradient(mouse.x,mouse.y,0,mouse.x,mouse.y,90);
+  g.addColorStop(0,'rgba(232,85,122,.13)'); g.addColorStop(.5,'rgba(155,89,182,.06)'); g.addColorStop(1,'rgba(0,0,0,0)');
+  ctx.save(); ctx.fillStyle=g; ctx.beginPath(); ctx.arc(mouse.x,mouse.y,90,0,Math.PI*2); ctx.fill(); ctx.restore();
+}
+
+/* ── collections ── */
+const bgParticles = Array.from({length: isTouch?50:80}, ()=>new BgP());
+let trails=[], bursts=[];
+const rings = Array.from({length:4},()=>new VortexRing());
+let ringIdx=0, tThrottle=0, holdIv=null;
+
+/* ── mouse interactions ── */
+if (!isTouch) {
+  document.addEventListener('mousemove',()=>{
+    if(++tThrottle%2) return;
+    const n=mouse.down?4:2;
+    for(let i=0;i<n;i++) trails.push(new TrailP(mouse.x,mouse.y));
+  });
+  document.addEventListener('click',e=>{
+    for(let i=0;i<32;i++) bursts.push(new BurstP(e.clientX,e.clientY));
+    rings[ringIdx++%4].activate(e.clientX,e.clientY);
+    const d=document.createElement('div'); d.className='ripple';
+    const sz=100+rnd(0,60);
+    d.style.cssText=`width:${sz}px;height:${sz}px;left:${e.clientX}px;top:${e.clientY}px;border:2px solid rgba(212,168,67,.7);box-shadow:0 0 20px rgba(232,85,122,.4);`;
+    document.body.appendChild(d); setTimeout(()=>d.remove(),900);
+  });
+  document.addEventListener('mousedown',()=>{ holdIv=setInterval(()=>{ rings[ringIdx++%4].activate(mouse.x,mouse.y); for(let i=0;i<8;i++)bursts.push(new BurstP(mouse.x,mouse.y)); },180); });
+  document.addEventListener('mouseup',()=>clearInterval(holdIv));
+}
+
+/* ── touch tap burst ── */
+document.addEventListener('touchstart', e=>{
+  const t=e.changedTouches[0];
+  for(let i=0;i<16;i++) bursts.push(new BurstP(t.clientX,t.clientY));
+  for(let i=0;i<8;i++) trails.push(new TrailP(t.clientX,t.clientY,true));
+  rings[ringIdx++%4].activate(t.clientX,t.clientY);
+}, {passive:true});
+
+/* ── touch drag trail ── */
+document.addEventListener('touchmove', e=>{
+  Array.from(e.changedTouches).forEach(t=>{
+    for(let i=0;i<2;i++) trails.push(new TrailP(t.clientX,t.clientY,true));
+  });
+}, {passive:true});
+
+/* ── render loop ── */
+function animate(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  if(!isTouch) drawAura();
+  bgParticles.forEach(p=>{p.update();p.draw();});
+  rings.forEach(r=>{r.update();r.draw();});
+  trails  = trails.filter(p=>{ const a=p.update(); if(a)p.draw(); return a; });
+  bursts  = bursts.filter(p=>{ const a=p.update(); if(a)p.draw(); return a; });
+  requestAnimationFrame(animate);
+}
+animate();
+
+/* ── header hearts ── */
+const hhEl = document.getElementById('headerHearts');
+['❤️','💖','💕','💗','💝','🌸','✨'].forEach((e,i)=>{
+  for(let j=0;j<2;j++){
+    const el=document.createElement('div'); el.className='hh';
+    el.textContent=e; el.style.left=`${rnd(5,95)}%`;
+    el.style.fontSize=`${rnd(8,20)}px`;
+    el.style.animationDuration=`${rnd(4,9)}s`;
+    el.style.animationDelay=`${rnd(0,6)}s`;
+    hhEl.appendChild(el);
+  }
+});
+
+/* ── scroll reveal ── */
+const obs = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting)e.target.classList.add('visible'); }), {threshold:.1});
+document.querySelectorAll('.section').forEach(el=>obs.observe(el));
+
+const eduObs = new IntersectionObserver(es=>es.forEach((e,i)=>{ if(e.isIntersecting)setTimeout(()=>e.target.classList.add('visible'),i*110); }), {threshold:.08});
+document.querySelectorAll('.edu-card').forEach(el=>eduObs.observe(el));
+
+const sibObs = new IntersectionObserver(es=>es.forEach((e,i)=>{ if(e.isIntersecting)setTimeout(()=>e.target.classList.add('visible'),i*130); }), {threshold:.08});
+document.querySelectorAll('.sib-card').forEach(el=>sibObs.observe(el));
+</script>
+</body>
+</html>
